@@ -1,0 +1,91 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Example search area",
+        "description": "Illustrative boundary for a location reported at area level.",
+        "stroke": "#8357ac",
+        "stroke-width": 2,
+        "fill": "#8357ac",
+        "fill-opacity": 0.13
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.2,
+              19.412
+            ],
+            [
+              -99.178,
+              19.412
+            ],
+            [
+              -99.178,
+              19.424
+            ],
+            [
+              -99.2,
+              19.424
+            ],
+            [
+              -99.2,
+              19.412
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Approximate location",
+        "description": "Illustrative centroid. Separate properties can share this approximate pin.",
+        "marker-color": "#8357ac",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.189,
+          19.418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "More specific location A",
+        "description": "Synthetic location candidate from a more specific record.",
+        "marker-color": "#aa6630",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.195,
+          19.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "More specific location B",
+        "description": "Synthetic location candidate from a second record.",
+        "marker-color": "#aa6630",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.182,
+          19.416
+        ]
+      }
+    }
+  ]
+}

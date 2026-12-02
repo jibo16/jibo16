@@ -4,9 +4,29 @@
 
 I reverse-engineer how platforms publish data and build scrapers that can recover from interruptions. At Noctivel, we trace records back to their sources before they inform a decision.
 
-[![Two reports trace back to the same distributor’s message. Open the interactive source-tracing exercise.](./trace-a-signal.gif)](https://noctivel.com/#investigacion)
+[Local developments](#local-developments) · [Open the GitHub map](./coordinate-audit-example.geojson)
 
-[**Trace the reports yourself**](https://noctivel.com/#investigacion) · [Compare catalogs in an interactive matrix](https://noctivel.com/Inteligencia.dc.html#solapamiento)
+## Try it here
+
+A trade newsletter and a buyers’ forum both report a shortage. How many independent sources support the claim?
+
+<details>
+<summary><strong>Open the newsletter’s evidence</strong></summary>
+
+The newsletter quotes a message from a distributor.
+
+</details>
+
+<details>
+<summary><strong>Open the forum’s evidence</strong></summary>
+
+The forum posts a screenshot of that same distributor’s message. Both reports trace back to **one source**.
+
+</details>
+
+[**Run the full source-tracing demo**](https://noctivel.com/#investigacion) · [Explore the catalog overlap matrix](https://noctivel.com/Inteligencia.dc.html#solapamiento)
+
+[![Animation tracing two reports back to one shared source. Open the full exercise on Noctivel.](./trace-a-signal.gif)](https://noctivel.com/#investigacion)
 
 ## Explore the work
 
@@ -14,26 +34,9 @@ I reverse-engineer how platforms publish data and build scrapers that can recove
 
 **56,213 listings with more precise platform-reported coordinates.** We audited 173,455 pins that pointed to area centers, rejected invalid and clustered candidates, and retained approximation labels wherever the evidence fell short. The June 2026 inventory covered **3.55 million listing rows across 16 portals**.
 
-[Coordinate audit](https://noctivel.com/Casos.dc.html#trabajo-ubicacion) · [Dataset inventory](https://noctivel.com/Inteligencia.dc.html#escala)
+[**Explore the interactive map on GitHub**](./coordinate-audit-example.geojson) · [Coordinate audit](https://noctivel.com/Casos.dc.html#trabajo-ubicacion) · [Dataset inventory](https://noctivel.com/Inteligencia.dc.html#escala)
 
-<details>
-<summary>Open the interactive map example</summary>
-
-Select a pin to see what it represents. The purple pin refers to an area. The two amber pins illustrate candidates from more specific records. These coordinates were drawn for this example.
-
-```geojson
-{
-  "type": "FeatureCollection",
-  "features": [
-    {"type":"Feature","properties":{"title":"Example search area","description":"A schematic area that contains two different observations.","stroke":"#8357ac","stroke-width":2,"fill":"#8357ac","fill-opacity":0.13},"geometry":{"type":"Polygon","coordinates":[[[-99.2,19.412],[-99.178,19.412],[-99.178,19.424],[-99.2,19.424],[-99.2,19.412]]]}},
-    {"type":"Feature","properties":{"title":"Approximate location","description":"An area-level pin. Multiple listings may share this coordinate.","marker-color":"#8357ac","marker-size":"medium"},"geometry":{"type":"Point","coordinates":[-99.189,19.418]}},
-    {"type":"Feature","properties":{"title":"Candidate A","description":"Illustrative location from a more specific record.","marker-color":"#aa6630","marker-size":"medium"},"geometry":{"type":"Point","coordinates":[-99.195,19.42]}},
-    {"type":"Feature","properties":{"title":"Candidate B","description":"A second illustrative location within the same area.","marker-color":"#aa6630","marker-size":"medium"},"geometry":{"type":"Point","coordinates":[-99.182,19.416]}}
-  ]
-}
-```
-
-</details>
+The map uses synthetic points. Open the purple pin for the area-level estimate and the amber pins for the two more specific candidates.
 
 ### Fragrance sourcing at Augurea
 
@@ -41,11 +44,35 @@ Select a pin to see what it represents. The purple pin refers to an area. The tw
 
 [Assortment decision](https://noctivel.com/Casos.dc.html#trabajo-lote) · [Commercial finance study](https://noctivel.com/Casos.dc.html)
 
-### Systematic trading research
+### Systematic trading research · Equities, ETFs and crypto
 
-I built a lab for U.S. equities, ETFs and crypto. It uses Numba-accelerated backtesting, out-of-sample and cross-market tests, intraday replay, and simulated execution to evaluate strategies and position sizing.
+I study U.S. equities, ETFs and crypto with Numba-accelerated backtests, out-of-sample checks, cross-market tests and intraday replay. I use simulated execution to evaluate strategy robustness and position sizing.
 
-[Early DAX and VOO research notebooks](https://github.com/jibo16/ProyectPredictor)
+## Local developments
+
+### HermesProsperitas · Quantitative research and paper trading
+
+I built an event-driven backtesting and paper-trading platform for testing strategies and risk controls. It includes tick, volume and dollar bars, historical replay, and tests for the paper engine and signal orchestration. [Earlier public DAX and VOO research](https://github.com/jibo16/ProyectPredictor)
+
+### Noctivel Data Observatory · Real estate analytics
+
+A bilingual React and FastAPI platform for Mexican housing indicators and dashboards. Its data model carries location precision through to the API. The prototype includes account-scoped watchlists and PostgreSQL row-level security.
+
+### Perfumes_success · Collector orchestration
+
+A Python and Prefect system for running fragrance collectors concurrently and monitoring changes in prices and availability. It budgets resources per worker, resumes interrupted captures using saved cursors, and keeps the last valid output available during a failed write.
+
+### Ecommerce_Success · Commerce engineering
+
+A React and TypeScript storefront and admin interface with a local Supabase and PostgreSQL stack. The integration tests cover idempotent payment webhooks and repeated delivery.
+
+### Mobility research prototype
+
+A geospatial analysis workflow that organizes road-event observations over time and generates interactive maps for inspection.
+
+### Corvyn · Desktop computer vision
+
+A C#/.NET companion for Windows. It reads screen state, presents a click-through overlay and records a persistent campaign history.
 
 ## Engineering behind the work
 
