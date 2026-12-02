@@ -2,31 +2,33 @@
 
 **Data acquisition systems · Market intelligence · Quantitative research**
 
-I reverse-engineer how platforms publish data and build scrapers that can recover from interruptions. At Noctivel, we trace records back to their sources before they inform a decision.
-
-[Local developments](#local-developments) · [Open the GitHub map](./coordinate-audit-example.geojson)
+I build data collection systems that recover from interruptions and trace observations back to their sources.
 
 ## Try it here
 
-A trade newsletter and a buyers’ forum both report a shortage. How many independent sources support the claim?
+### [Open the live source-tracing exercise](https://noctivel.com/#investigacion)
 
-<details>
-<summary><strong>Open the newsletter’s evidence</strong></summary>
+Open the two reports and watch the independent-source count change as you uncover their origins. [Compare catalogs in the interactive matrix](https://noctivel.com/Inteligencia.dc.html#solapamiento)
 
-The newsletter quotes a message from a distributor.
+### Compare map pins in GitHub
 
-</details>
+Zoom the map and select a marker. Compare one area-level pin with the more precise candidates our audit looks for.
 
-<details>
-<summary><strong>Open the forum’s evidence</strong></summary>
+[**Before · shared area pin**](./coordinate-audit-before.geojson) · [**After · candidate locations**](./coordinate-audit-example.geojson) · [Published audit](https://noctivel.com/Casos.dc.html#trabajo-ubicacion)
 
-The forum posts a screenshot of that same distributor’s message. Both reports trace back to **one source**.
+```geojson
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type":"Feature","properties":{"title":"Example search area","description":"Illustrative boundary for a location reported at area level.","stroke":"#8357ac","stroke-width":2,"fill":"#8357ac","fill-opacity":0.13},"geometry":{"type":"Polygon","coordinates":[[[-99.2,19.412],[-99.178,19.412],[-99.178,19.424],[-99.2,19.424],[-99.2,19.412]]]}},
+    {"type":"Feature","properties":{"title":"Shared area centroid","description":"Both synthetic records were initially represented by this area-level pin.","marker-color":"#8357ac","marker-size":"medium"},"geometry":{"type":"Point","coordinates":[-99.189,19.418]}},
+    {"type":"Feature","properties":{"title":"More specific location A","description":"Synthetic location candidate from a more specific record.","marker-color":"#aa6630","marker-size":"medium"},"geometry":{"type":"Point","coordinates":[-99.195,19.42]}},
+    {"type":"Feature","properties":{"title":"More specific location B","description":"Synthetic location candidate from a second record.","marker-color":"#aa6630","marker-size":"medium"},"geometry":{"type":"Point","coordinates":[-99.182,19.416]}}
+  ]
+}
+```
 
-</details>
-
-[**Run the full source-tracing demo**](https://noctivel.com/#investigacion) · [Explore the catalog overlap matrix](https://noctivel.com/Inteligencia.dc.html#solapamiento)
-
-[![Animation tracing two reports back to one shared source. Open the full exercise on Noctivel.](./trace-a-signal.gif)](https://noctivel.com/#investigacion)
+*The map uses synthetic points for the exercise.*
 
 ## Explore the work
 
@@ -34,9 +36,7 @@ The forum posts a screenshot of that same distributor’s message. Both reports 
 
 **56,213 listings with more precise platform-reported coordinates.** We audited 173,455 pins that pointed to area centers, rejected invalid and clustered candidates, and retained approximation labels wherever the evidence fell short. The June 2026 inventory covered **3.55 million listing rows across 16 portals**.
 
-[**Explore the interactive map on GitHub**](./coordinate-audit-example.geojson) · [Coordinate audit](https://noctivel.com/Casos.dc.html#trabajo-ubicacion) · [Dataset inventory](https://noctivel.com/Inteligencia.dc.html#escala)
-
-The map uses synthetic points. Open the purple pin for the area-level estimate and the amber pins for the two more specific candidates.
+[Explore the map](#compare-map-pins-in-github) · [Dataset inventory](https://noctivel.com/Inteligencia.dc.html#escala)
 
 ### Fragrance sourcing at Augurea
 
@@ -87,6 +87,8 @@ I went from finding listing IDs in sitemaps to comparing how platforms represent
 - **Modeling and backtesting.** pandas, NumPy, Numba, Jupyter and TradingView Pine Script.
 
 </details>
+
+[![Two reports trace back to the same source. Open the live exercise.](./trace-a-signal.gif)](https://noctivel.com/#investigacion)
 
 ![An illustrated observatory where a silicon wafer transforms scattered signals into structured data.](./silicon-observatory.jpg)
 
