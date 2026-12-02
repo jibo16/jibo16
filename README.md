@@ -48,6 +48,8 @@ Zoom the map and select a marker. Compare one area-level pin with the more preci
 
 I study U.S. equities, ETFs and crypto with Numba-accelerated backtests, out-of-sample checks, cross-market tests and intraday replay. I use simulated execution to evaluate strategy robustness and position sizing.
 
+[**Explore the 13-desk research closeout**](./research/trading/README.md) · [Download the research archive](./research/trading/trading-research-2026-11-05.zip)
+
 ## Local developments
 
 ### HermesProsperitas · Quantitative research and paper trading
